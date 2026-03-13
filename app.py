@@ -134,7 +134,7 @@ def instructions_page():
 
 def chat_page():
     """Main chat interface page"""
-    st.title("🤖 AI ChatBot")
+    st.title("🤖 Smart Research Assistant Chatbot")
 
     # ------------------------------
     ## RAG
@@ -229,7 +229,7 @@ def chat_page():
         # Add bot response to chat history
         st.session_state.messages.append({"role": "assistant", "content": response})
     else:
-        st.info("🔧 No API keys found in environment variables. Please check the Instructions page to set up your API keys.")
+        st.info("🔧 Welcome Researcher!!!")
 
 def main():
     st.set_page_config(
