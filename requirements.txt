@@ -1,0 +1,14 @@
+streamlit 
+langchain-openai 
+# langchain-groq 
+# langchain-google-genai 
+# langchain-core
+langchain
+openai
+duckduckgo-search
+langchain-community
+ddgs
+chromadb 
+langchain-community
+pypdf 
+sentence-transformers
